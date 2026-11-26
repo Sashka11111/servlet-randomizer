@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Рандомайзер</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+  <section class="cards">
+    <form class="card" action="randomizer" method="post">
+      <input type="hidden" name="action" value="users">
+      <h2>01. Випадкові користувачі</h2>
+      <label>Список користувачів</label>
+      <textarea name="users" required placeholder="Олександр, Марія, Іван, Софія"></textarea>
+      <small>Розділяйте імена комами, крапкою з комою або переносом рядка.</small>
+      <label>Скільки обрати?</label><input type="number" name="count" min="1" value="1" required>
+      <button type="submit">Обрати користувачів</button>
+    </form>
+    <form class="card" action="randomizer" method="post">
+      <input type="hidden" name="action" value="numbers">
+      <h2>02. Випадкові числа</h2>
+      <div class="two"><div><label>Від</label><input type="number" name="min" value="1" required></div>
+      <div><label>До</label><input type="number" name="max" value="100" required></div></div>
+      <label>Кількість чисел</label><input type="number" name="count" min="1" value="1" required>
+      <small>Межі діапазону включаються. Числа в межах одного запиту не повторюються.</small>
+      <button type="submit">Згенерувати числа</button>
+    </form>
+    <form class="card" action="randomizer" method="post">
+      <input type="hidden" name="action" value="nearest">
+      <h2>03. Найближче число</h2>
+      <label>Ваші числа</label><textarea name="values" required placeholder="12, 25, 38, 50"></textarea>
+      <small>Введіть цілі числа через пробіл або кому.</small>
+        <div class="two"><div><label>Випадкове число від</label><input type="number" name="min" value="1" required></div>
+            <div><label>до</label><input type="number" name="max" value="100" required></div></div>
+        <label>Скільки випадкових чисел</label><input type="number" name="count" min="1" value="1" required>
+        <button type="submit">Знайти найближче</button>
+    </form>
+  </section>
+</main>
+</body></html>
